@@ -1,0 +1,1 @@
+async function c(n){const e=await createImageBitmap(n),i=Math.min(1,1280/Math.max(e.width,e.height)),t=document.createElement("canvas");t.width=Math.round(e.width*i),t.height=Math.round(e.height*i),t.getContext("2d").drawImage(e,0,0,t.width,t.height);let a=.8,h;do h=await new Promise(o=>t.toBlob(m=>o(m),"image/jpeg",a)),a-=.15;while(h.size>200*1024&&a>.2);return h}export{c as k};
